@@ -4,13 +4,9 @@
   <b>An open design for triaging Impossible Travel alerts: close the benign ones safely, and escalate only on proof of compromise.</b>
 </p>
 
-<p align="center">
-  <a href="media/geo-hopping-agent.mp4">
-    <img src="media/video-poster.png" width="820" alt="Watch the 4-minute explainer video">
-  </a>
-  <br>
-  <sub>▶ <a href="media/geo-hopping-agent.mp4"><b>Watch the 4-minute explainer</b></a> · narrated, with captions</sub>
-</p>
+https://github.com/user-attachments/assets/4df0a022-8fa8-4774-9890-9fe5882e3a46
+
+<p align="center"><sub>▶ 4-minute narrated explainer · <a href="media/geo-hopping-agent.mp4">download the video</a></sub></p>
 
 <p align="center">
   <img alt="Type: design" src="https://img.shields.io/badge/type-design%20spec-2F5BD3">
